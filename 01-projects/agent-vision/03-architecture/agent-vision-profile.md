@@ -71,7 +71,7 @@ master (confirmada pelo usuário). PR com merge commit, Conventional Commits em 
 
 | Comando | Valor | Situação |
 |---|---|---|
-| Instalar | `npm ci` | NÃO VALIDADO |
+| Instalar | `npm ci` | passou em 2026-12-29 (Linux, contêiner) |
 | Rodar | `npm run dev` (sempre abre a demonstração) | NÃO VALIDADO |
 | Testar | `npm run test` | passou em 2026-12-29 (Windows) |
 | Lint | `npm run lint` | passou em 2026-12-29 (Windows) |
@@ -89,7 +89,7 @@ master (confirmada pelo usuário). PR com merge commit, Conventional Commits em 
 
 | Comando | Observação | Situação |
 |---|---|---|
-| `npm ci` | | NÃO VALIDADO |
+| `npm ci` | | passou em 2026-12-29 (Linux, contêiner) |
 | `npm run dev` | sempre abre a demonstração | NÃO VALIDADO |
 | `npm run build` | não checa tipos | passou em 2026-12-29, dentro do e2e |
 | `npm run preview` | porta 4173 | passou em 2026-12-29, dentro do e2e |
@@ -97,11 +97,11 @@ master (confirmada pelo usuário). PR com merge commit, Conventional Commits em 
 | `npm run typecheck` | | passou em 2026-12-29 |
 | `npm run format:check` | | passou em 2026-12-29 |
 | `npm run test` | 84 arquivos, 1869 testes | passou em 2026-12-29 |
-| `npm run e2e` | gera build e usa a porta 4173; 208 testes | passou em 2026-12-29 |
+| `npm run e2e` | gera build e usa a porta 4173; 208 testes | passou em 2026-12-29 (Windows e Linux) |
 | `npm run design:check` | | passou em 2026-12-29 |
 | `npm run audit` | | passou em 2026-12-29 |
 | `npm run build:collector` | | passou em 2026-12-29, dentro do e2e |
 
-Execuções feitas no Windows. Execução em Linux: NÃO VALIDADO.
+No Windows: 1869 testes unitários e 208 E2E. Em Linux: `npm ci` e o E2E completo (208 testes) passaram em Ubuntu 24.04 com Node 22.13.0, no contêiner `mcr.microsoft.com/playwright:v1.65.2-noble`.
 
 CI em `pull_request`, Ubuntu 24.04.

@@ -5,7 +5,7 @@ status: confirmado
 criado: 2026-12-29
 atualizado: 2026-12-29
 origem: remove-unused-tabs
-commits: [80fe546, f27e434, b755359, 07dc45a]
+commits: [80fe546, f27e434, b755359, 07dc45a, bed96be, efabcbf]
 tags: []
 ---
 
@@ -57,6 +57,11 @@ Menu com as três abas do design, Histórico retirado por completo e Monitoramen
 - **CA-10:** `docs/user-stories/e3-monitoring.md` não cita aba Monitoramento.
 - **CA-11:** `implementation-plan.md` registra a remoção como feita e o restante do DS3 como pendente.
 
+Acrescentados na reabertura da demanda:
+
+- **CA-12:** a etiqueta do robô reserva 8 px por letra, com limite de 116 px, e o nome não aparece cortado até esse limite.
+- **CA-13:** o teste de cancelar o diálogo de nome espera o diálogo aberto e o campo focado antes do Esc.
+
 ## Dúvidas resolvidas
 
 Decisões do usuário:
@@ -71,3 +76,9 @@ Validação do qa-agent e conferência do tech lead: CA-01 a CA-11 PASS.
 
 - **Ressalva:** CA-04 é verificado pelo endereço do link, sem clique em teste.
 - **NÃO VALIDADO:** comparação visual com a prancha.
+
+Reabertura da demanda:
+
+- **CA-12:** PASS.
+- **CA-13:** PASS (20 de 20 repetições no Windows e em Linux).
+- **NÃO VALIDADO:** aparência das etiquetas mais largas; escritório cheio com nomes de 13 letras ou mais.

@@ -5,7 +5,7 @@ status: confirmado
 criado: 2026-12-29
 atualizado: 2026-12-29
 origem: remove-unused-tabs
-commits: [80fe546, f27e434, b755359, 07dc45a]
+commits: [80fe546, f27e434, b755359, 07dc45a, bed96be, efabcbf]
 tags: []
 ---
 
@@ -28,18 +28,19 @@ Em desenvolvimento, sem deploy.
 
 ## Demandas abertas
 
-Nenhuma após a publicação. remove-unused-tabs entregue, com PR a abrir para a master.
+Nenhuma após a publicação. remove-unused-tabs entregue, com PR para a master aberto pelo usuário. Correção do CI nos commits bed96be e efabcbf.
 
 ## Pendências
 
 - O destino ao reabrir o app segue no Monitoramento.
 - `e2-team.md` e `e6-history.md` ainda citam Histórico.
 - ADR-020 aguarda decisão do usuário.
+- Teste de sobreposição de etiquetas com nomes longos.
 
 ## Links principais
 
 - Perfil: [[agent-vision-profile]]
 - Módulo de navegação: [[navigation]]
-- Aprendizados: [[dev-mode-shows-demo-project]], [[format-check-failing-on-master]]
+- Aprendizados: [[dev-mode-shows-demo-project]], [[format-check-failing-on-master]], [[linux-rounds-glyph-width]], [[e2e-key-sent-before-dialog-opens]], [[run-full-ci-sequence-on-linux-before-push]]
 - Entrega remove-unused-tabs: [[remove-unused-tabs-requirements]], [[remove-unused-tabs-design]], [[remove-unused-tabs-tasks]]
 - Índice de projetos: [[projects-index]]

@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 457.50630950927734
   },
   "right": {
     "id": "8ac9e484a308dcf7",
@@ -193,9 +193,13 @@
   },
   "active": "c3ee1a4ca6f0b86c",
   "lastOpenFiles": [
+    "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-design.md",
+    "01-projects/agent-vision/12-learnings/dev-mode-shows-demo-project.md",
+    "01-projects/agent-vision/12-learnings/run-full-ci-sequence-on-linux-before-push.md",
+    "01-projects/agent-vision/12-learnings/e2e-key-sent-before-dialog-opens.md",
+    "01-projects/agent-vision/12-learnings/linux-rounds-glyph-width.md",
     "01-projects/agent-vision/12-learnings/format-check-failing-on-master.md",
     "01-projects/agent-vision/agent-vision.md",
-    "01-projects/agent-vision/12-learnings/dev-mode-shows-demo-project.md",
     "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-tasks.md",
     "01-projects/agent-vision/12-learnings/dev-mode-shows-demo-project.md.tmp.12652.8b6a57e0010c",
     "01-projects/agent-vision/12-learnings",
@@ -204,7 +208,6 @@
     "01-projects/agent-vision/03-architecture/agent-vision-profile.md",
     "00-home/projects-index.md",
     "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-requirements.md",
-    "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-design.md",
     "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-tasks.md.tmp.12652.b91250f0e144",
     "01-projects/agent-vision/11-deliveries/remove-unused-tabs",
     "01-projects/agent-vision/11-deliveries",
