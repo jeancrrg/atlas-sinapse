@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "dd2685c07be423c1",
+        "id": "be95e0017f8c5c17",
         "type": "tabs",
         "children": [
           {
-            "id": "c3ee1a4ca6f0b86c",
+            "id": "4f591c2c30a1e8fd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-projects/agent-vision/11-deliveries/team-floors/team-floors-resume.md",
+                "file": "01-PROJETOS/Agent Vision/Arquitetura/Módulos/Navegação.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "team-floors-resume"
+              "title": "Navegação"
             }
           }
         ]
@@ -191,43 +191,43 @@
       "bases:Criar nova base": false
     }
   },
-  "active": "c3ee1a4ca6f0b86c",
+  "active": "4f591c2c30a1e8fd",
   "lastOpenFiles": [
-    "01-projects/agent-vision/10-decisions/event-only-team-and-session.md",
-    "01-projects/agent-vision/10-decisions/wait-hooks-and-events.md",
-    "01-projects/agent-vision/10-decisions/project-folder-and-local-hooks.md",
-    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-project-tasks.md",
-    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-project-design.md",
-    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-usage.md",
-    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-project-requirements.md",
+    "01-PROJETOS/Agent Vision/Aprendizados/Falha de Largura de Texto no Linux.md",
+    "99-TEMPLATES/Template de Entidade.md",
+    "99-TEMPLATES/Template de Desenho.md",
+    "99-TEMPLATES/Template de Aprendizado.md",
+    "99-TEMPLATES/Template de ADR.md",
     "01-projects/agent-vision/11-deliveries/team-floors/team-floors-resume.md",
-    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-decisions.md",
-    "01-projects/agent-vision/12-learnings/dev-mode-shows-demo-project.md",
-    "01-projects/agent-vision/10-decisions/global-team-subfolder-read-access.md",
-    "01-projects/agent-vision/10-decisions",
-    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-tasks.md",
-    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-design.md",
-    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-requirements.md",
-    "01-projects/agent-vision/11-deliveries/team-floors",
-    "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-design.md",
-    "01-projects/agent-vision/12-learnings/run-full-ci-sequence-on-linux-before-push.md",
-    "01-projects/agent-vision/12-learnings/e2e-key-sent-before-dialog-opens.md",
-    "01-projects/agent-vision/12-learnings/linux-rounds-glyph-width.md",
-    "01-projects/agent-vision/12-learnings/format-check-failing-on-master.md",
-    "01-projects/agent-vision/agent-vision.md",
-    "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-tasks.md",
-    "01-projects/agent-vision/12-learnings/dev-mode-shows-demo-project.md.tmp.12652.8b6a57e0010c",
-    "01-projects/agent-vision/12-learnings",
-    "01-projects/agent-vision/03-architecture/modules/navigation.md",
-    "01-projects/agent-vision/03-architecture/modules",
-    "01-projects/agent-vision/03-architecture/agent-vision-profile.md",
-    "00-home/projects-index.md",
-    "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-requirements.md",
-    "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-tasks.md.tmp.12652.b91250f0e144",
-    "01-projects/agent-vision/11-deliveries/remove-unused-tabs",
-    "01-projects/agent-vision/11-deliveries",
-    "01-projects/agent-vision/03-architecture",
-    "01-projects/agent-vision",
-    "99-templates/adr-template.md"
+    "02-COMPARTILHADO/Padrões",
+    "02-COMPARTILHADO/Aprendizados",
+    "02-COMPARTILHADO",
+    "00-INÍCIO/Índice de Projetos.md",
+    "00-INÍCIO",
+    "01-PROJETOS/Agent Vision/Entregas/Remoção de Abas sem Uso/Tarefas de Remoção de Abas sem Uso.md",
+    "01-PROJETOS/Agent Vision/Entregas/Remoção de Abas sem Uso/Requisitos de Remoção de Abas sem Uso.md",
+    "01-PROJETOS/Agent Vision/Entregas/Remoção de Abas sem Uso/Desenho de Remoção de Abas sem Uso.md",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Uso de Andares dos Times.md",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Tarefas de Andares dos Times.md",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Tarefas de Andares dos Times por Projeto.md",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Retomada de Andares dos Times.md",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Requisitos de Andares dos Times.md",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Requisitos de Andares dos Times por Projeto.md",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Desenho de Andares dos Times por Projeto.md",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Desenho de Andares dos Times.md",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Decisões de Andares dos Times.md",
+    "01-PROJETOS/Agent Vision/Arquitetura/Módulos/Navegação.md",
+    "01-PROJETOS/Agent Vision/Entregas/Remoção de Abas sem Uso",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times",
+    "01-PROJETOS/Agent Vision/Arquitetura/Perfil do Agent Vision.md",
+    "01-PROJETOS/Agent Vision/Arquitetura/Módulos",
+    "01-PROJETOS/Agent Vision/Decisões/Pasta do Projeto e Hooks Locais.md",
+    "01-PROJETOS/Agent Vision/Decisões/Time e Sessão Só por Eventos.md",
+    "01-PROJETOS/Agent Vision/Decisões/Leitura de Subpastas do Time Global.md",
+    "01-PROJETOS/Agent Vision/Decisões/Hooks e Eventos de Espera.md",
+    "01-PROJETOS/Agent Vision/Aprendizados/Verificação de Formato Falhando na Master.md",
+    "01-PROJETOS/Agent Vision/Entregas",
+    "01-PROJETOS/Agent Vision/Arquitetura",
+    "01-PROJETOS/Agent Vision/Decisões"
   ]
 }
