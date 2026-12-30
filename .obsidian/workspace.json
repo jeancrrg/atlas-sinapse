@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "be95e0017f8c5c17",
+        "id": "5e12b948ebeaa6e7",
         "type": "tabs",
         "children": [
           {
-            "id": "4f591c2c30a1e8fd",
+            "id": "d1b148b00b1b1b47",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-PROJETOS/Agent Vision/Arquitetura/Módulos/Navegação.md",
+                "file": "99-TEMPLATES/Template de Perfil.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Navegação"
+              "title": "Template de Perfil"
             }
           }
         ]
@@ -191,19 +191,22 @@
       "bases:Criar nova base": false
     }
   },
-  "active": "4f591c2c30a1e8fd",
+  "active": "d1b148b00b1b1b47",
   "lastOpenFiles": [
-    "01-PROJETOS/Agent Vision/Aprendizados/Falha de Largura de Texto no Linux.md",
+    "99-TEMPLATES/Template de ADR.md",
+    "99-TEMPLATES/Template de Tarefas.md",
+    "99-TEMPLATES/Template de Requisitos.md",
+    "99-TEMPLATES/Template de Regra de Negócio.md",
+    "99-TEMPLATES/Template de Projeto.md",
+    "99-TEMPLATES/Template de Perfil.md",
+    "99-TEMPLATES/Template de Módulo.md",
+    "99-TEMPLATES/Template de Integração.md",
+    "99-TEMPLATES/Template de Fluxo.md",
+    "99-TEMPLATES/Template de Evento.md",
     "99-TEMPLATES/Template de Entidade.md",
+    "99-TEMPLATES/Template de Endpoint.md",
     "99-TEMPLATES/Template de Desenho.md",
     "99-TEMPLATES/Template de Aprendizado.md",
-    "99-TEMPLATES/Template de ADR.md",
-    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-resume.md",
-    "02-COMPARTILHADO/Padrões",
-    "02-COMPARTILHADO/Aprendizados",
-    "02-COMPARTILHADO",
-    "00-INÍCIO/Índice de Projetos.md",
-    "00-INÍCIO",
     "01-PROJETOS/Agent Vision/Entregas/Remoção de Abas sem Uso/Tarefas de Remoção de Abas sem Uso.md",
     "01-PROJETOS/Agent Vision/Entregas/Remoção de Abas sem Uso/Requisitos de Remoção de Abas sem Uso.md",
     "01-PROJETOS/Agent Vision/Entregas/Remoção de Abas sem Uso/Desenho de Remoção de Abas sem Uso.md",
@@ -213,21 +216,18 @@
     "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Retomada de Andares dos Times.md",
     "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Requisitos de Andares dos Times.md",
     "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Requisitos de Andares dos Times por Projeto.md",
-    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Desenho de Andares dos Times por Projeto.md",
     "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Desenho de Andares dos Times.md",
+    "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Desenho de Andares dos Times por Projeto.md",
     "01-PROJETOS/Agent Vision/Entregas/Andares dos Times/Decisões de Andares dos Times.md",
-    "01-PROJETOS/Agent Vision/Arquitetura/Módulos/Navegação.md",
     "01-PROJETOS/Agent Vision/Entregas/Remoção de Abas sem Uso",
     "01-PROJETOS/Agent Vision/Entregas/Andares dos Times",
-    "01-PROJETOS/Agent Vision/Arquitetura/Perfil do Agent Vision.md",
     "01-PROJETOS/Agent Vision/Arquitetura/Módulos",
-    "01-PROJETOS/Agent Vision/Decisões/Pasta do Projeto e Hooks Locais.md",
-    "01-PROJETOS/Agent Vision/Decisões/Time e Sessão Só por Eventos.md",
-    "01-PROJETOS/Agent Vision/Decisões/Leitura de Subpastas do Time Global.md",
-    "01-PROJETOS/Agent Vision/Decisões/Hooks e Eventos de Espera.md",
-    "01-PROJETOS/Agent Vision/Aprendizados/Verificação de Formato Falhando na Master.md",
     "01-PROJETOS/Agent Vision/Entregas",
+    "01-PROJETOS/Agent Vision/Decisões",
+    "01-PROJETOS/Agent Vision/Aprendizados",
     "01-PROJETOS/Agent Vision/Arquitetura",
-    "01-PROJETOS/Agent Vision/Decisões"
+    "01-PROJETOS/Agent Vision",
+    "01-PROJETOS",
+    "00-INÍCIO"
   ]
 }
