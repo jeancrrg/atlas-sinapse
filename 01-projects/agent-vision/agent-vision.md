@@ -3,7 +3,7 @@ tipo: projeto
 projeto: agent-vision
 status: confirmado
 criado: 2026-12-29
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 origem: remove-unused-tabs
 commits: [80fe546, f27e434, b755359, 07dc45a, bed96be, efabcbf]
 tags: []
@@ -28,7 +28,9 @@ Em desenvolvimento, sem deploy.
 
 ## Demandas abertas
 
-Nenhuma após a publicação. remove-unused-tabs entregue, com PR para a master aberto pelo usuário. Correção do CI nos commits bed96be e efabcbf.
+- team-floors (branch `feature/team-floors`): aprovação 1 da entrega 1 dada em 2026-12-30; nenhum código escrito. Retomar por [[team-floors-resume]]. Ver também [[team-floors-project-requirements]], [[team-floors-project-design]], [[team-floors-project-tasks]] e [[team-floors-usage]].
+
+remove-unused-tabs entregue, com PR para a master aberto pelo usuário. Correção do CI nos commits bed96be e efabcbf.
 
 ## Pendências
 
@@ -43,4 +45,7 @@ Nenhuma após a publicação. remove-unused-tabs entregue, com PR para a master 
 - Módulo de navegação: [[navigation]]
 - Aprendizados: [[dev-mode-shows-demo-project]], [[format-check-failing-on-master]], [[linux-rounds-glyph-width]], [[e2e-key-sent-before-dialog-opens]], [[run-full-ci-sequence-on-linux-before-push]]
 - Entrega remove-unused-tabs: [[remove-unused-tabs-requirements]], [[remove-unused-tabs-design]], [[remove-unused-tabs-tasks]]
+- Entrega team-floors (entrega 1 aprovada, planejada): [[team-floors-resume]] (ponto de retomada), [[team-floors-project-requirements]] (requisitos), [[team-floors-project-design]] (desenho), [[team-floors-project-tasks]] (tarefas), [[team-floors-usage]] (uso da plataforma, rascunho)
+- Decisões de team-floors (aceitas, ainda não entregues): [[project-folder-and-local-hooks]] (ADR-022), [[wait-hooks-and-events]] (ADR-023), [[event-only-team-and-session]] (ADR-024)
+- Histórico substituído de team-floors: [[team-floors-decisions]], [[global-team-subfolder-read-access]] (ADR nunca aceito), [[team-floors-requirements]], [[team-floors-design]], [[team-floors-tasks]]
 - Índice de projetos: [[projects-index]]

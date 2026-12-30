@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-projects/agent-vision/12-learnings/dev-mode-shows-demo-project.md",
+                "file": "01-projects/agent-vision/11-deliveries/team-floors/team-floors-resume.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "dev-mode-shows-demo-project"
+              "title": "team-floors-resume"
             }
           }
         ]
@@ -193,8 +193,23 @@
   },
   "active": "c3ee1a4ca6f0b86c",
   "lastOpenFiles": [
-    "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-design.md",
+    "01-projects/agent-vision/10-decisions/event-only-team-and-session.md",
+    "01-projects/agent-vision/10-decisions/wait-hooks-and-events.md",
+    "01-projects/agent-vision/10-decisions/project-folder-and-local-hooks.md",
+    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-project-tasks.md",
+    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-project-design.md",
+    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-usage.md",
+    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-project-requirements.md",
+    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-resume.md",
+    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-decisions.md",
     "01-projects/agent-vision/12-learnings/dev-mode-shows-demo-project.md",
+    "01-projects/agent-vision/10-decisions/global-team-subfolder-read-access.md",
+    "01-projects/agent-vision/10-decisions",
+    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-tasks.md",
+    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-design.md",
+    "01-projects/agent-vision/11-deliveries/team-floors/team-floors-requirements.md",
+    "01-projects/agent-vision/11-deliveries/team-floors",
+    "01-projects/agent-vision/11-deliveries/remove-unused-tabs/remove-unused-tabs-design.md",
     "01-projects/agent-vision/12-learnings/run-full-ci-sequence-on-linux-before-push.md",
     "01-projects/agent-vision/12-learnings/e2e-key-sent-before-dialog-opens.md",
     "01-projects/agent-vision/12-learnings/linux-rounds-glyph-width.md",
@@ -213,10 +228,6 @@
     "01-projects/agent-vision/11-deliveries",
     "01-projects/agent-vision/03-architecture",
     "01-projects/agent-vision",
-    "99-templates/adr-template.md",
-    "Sem título.md",
-    "99-templates/entity-template.md",
-    "Sem título",
-    "99-templates/module-template.md"
+    "99-templates/adr-template.md"
   ]
 }
